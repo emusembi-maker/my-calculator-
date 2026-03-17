@@ -1,0 +1,124 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+
+body {
+    background: black;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.calculator {
+    background: #111;  
+    padding: 20px;
+    border-radius: 10px;
+    width: 320px;
+    box-shadow: 0 0 20px rgba(255,255,255,0.1);
+}
+
+
+.screen {
+    background: #222;  
+    color: indianred;  
+    text-align: right;
+    padding: 20px;
+    font-size: 2em;
+    margin-bottom: 20px;
+    border-radius: 5px;
+    min-height: 80px;
+    word-wrap: break-word;
+    font-family: monospace;
+}
+
+
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 10px;
+}
+
+
+button {
+    padding: 20px;
+    font-size: 1.2em;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    background: #333;  
+    color: white;
+    transition: 0.2s;
+}
+
+
+button:hover {
+    background: #444;  
+}
+
+
+button:active {
+    background: #555;
+    transform: scale(0.95);
+}
+
+
+.operator {
+    background: #ff9500;
+    color: white;
+    font-weight: bold;
+}
+
+.operator:hover {
+    background: #ffaa22;
+}
+
+
+.clear {
+    background: #c44;
+    color: white;
+}
+
+.clear:hover {
+    background: #d55;
+}
+
+
+.equals {
+    background: #4c4;
+    color: white;
+    font-weight: bold;
+    grid-column: span 1;
+}
+
+.equals:hover {
+    background: #5d5;
+}
+
+
+.zero {
+    grid-column: span 2;
+}
+
+
+.delete {
+    background: #a44;
+}
+
+.delete:hover {
+    background: #b55;
+}
+
+.buttons button:last-child {
+    background: #4c4;
+}
+
+.buttons button:last-child:hover {
+    background: #5d5;
+}
